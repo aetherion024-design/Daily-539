@@ -681,7 +681,7 @@ def main() -> None:
         for item in json.loads(history_path.read_text(encoding="utf-8")):
             records.append(DrawRecord(item["draw_date"], item.get("period", ""), tuple(item["numbers"])))
     if args.update:
-        for fetcher_name, fetcher in [("lotto-8", fetch_from_lotto8), ("pilio", fetch_from_pilio)]:
+        for fetcher_name, fetcher in [("pilio", fetch_from_pilio), ("lotto-8", fetch_from_lotto8)]:
             try:
                 fetched = fetcher()
                 print(f"[{fetcher_name}] 取得 {len(fetched)} 期（最新：{fetched[-1].draw_date if fetched else '無'}）")
