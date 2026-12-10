@@ -1,5 +1,53 @@
 [
   {
+    "draw_date": "2026-12-10",
+    "actual_numbers": [
+      "02",
+      "14",
+      "30",
+      "32",
+      "39"
+    ],
+    "predicted_recommended": [
+      "30",
+      "39",
+      "32",
+      "13",
+      "14",
+      "04",
+      "08"
+    ],
+    "predicted_solo": [
+      "30",
+      "39"
+    ],
+    "predicted_tudigong": "39",
+    "predicted_flames": [],
+    "tudigong_is_flame": false,
+    "hit_numbers": [
+      "02",
+      "14",
+      "30",
+      "32",
+      "39"
+    ],
+    "hit_count": 5,
+    "hit_categories": [
+      "星期牌",
+      "五路財神牌",
+      "獨支(30,39)",
+      "推薦7碼(30,39,32,14)"
+    ],
+    "tudigong_hit": true,
+    "predicted_weekday": "02",
+    "weekday_hit": true,
+    "predicted_tail": 9,
+    "tail_hit": true,
+    "tail_hit_nums": [
+      "39"
+    ]
+  },
+  {
     "draw_date": "2026-12-09",
     "actual_numbers": [
       "10",
