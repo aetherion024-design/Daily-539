@@ -1,5 +1,42 @@
 [
   {
+    "draw_date": "2026-12-14",
+    "actual_numbers": [
+      "02",
+      "05",
+      "10",
+      "25",
+      "39"
+    ],
+    "predicted_recommended": [
+      "34",
+      "14",
+      "30",
+      "20",
+      "38",
+      "17",
+      "12"
+    ],
+    "predicted_solo": [
+      "30",
+      "12"
+    ],
+    "predicted_tudigong": "17",
+    "predicted_flames": [],
+    "tudigong_is_flame": false,
+    "hit_numbers": [],
+    "hit_count": 0,
+    "hit_categories": [
+      "未命中"
+    ],
+    "tudigong_hit": false,
+    "predicted_weekday": "19",
+    "weekday_hit": false,
+    "predicted_tail": 8,
+    "tail_hit": false,
+    "tail_hit_nums": []
+  },
+  {
     "draw_date": "2026-12-12",
     "actual_numbers": [
       "12",
