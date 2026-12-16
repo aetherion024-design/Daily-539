@@ -1,5 +1,45 @@
 [
   {
+    "draw_date": "2026-12-16",
+    "actual_numbers": [
+      "27",
+      "30",
+      "34",
+      "38",
+      "39"
+    ],
+    "predicted_recommended": [
+      "29",
+      "02",
+      "30",
+      "32",
+      "39",
+      "11",
+      "23"
+    ],
+    "predicted_solo": [
+      "29",
+      "11"
+    ],
+    "predicted_tudigong": "32",
+    "predicted_flames": [],
+    "tudigong_is_flame": false,
+    "hit_numbers": [
+      "30",
+      "39"
+    ],
+    "hit_count": 2,
+    "hit_categories": [
+      "推薦7碼(30,39)"
+    ],
+    "tudigong_hit": false,
+    "predicted_weekday": "19",
+    "weekday_hit": false,
+    "predicted_tail": 2,
+    "tail_hit": false,
+    "tail_hit_nums": []
+  },
+  {
     "draw_date": "2026-12-15",
     "actual_numbers": [
       "04",
