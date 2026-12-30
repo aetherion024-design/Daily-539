@@ -1,99 +1,101 @@
 {
-  "target_date": "2026-12-30",
-  "based_on_last_draw": "2026-12-29",
+  "target_date": "2026-12-31",
+  "based_on_last_draw": "2026-12-30",
   "window_draws": 88,
   "recommended_numbers": [
-    "11",
-    "21",
-    "24",
     "14",
-    "22",
-    "02",
-    "39"
+    "34",
+    "39",
+    "27",
+    "16",
+    "32",
+    "19"
   ],
   "recommended_details": [
     {
-      "number": 11,
-      "formatted": "11",
-      "score": 41.8,
-      "is_flame": false
-    },
-    {
-      "number": 21,
-      "formatted": "21",
-      "score": 41.0,
-      "is_flame": false
-    },
-    {
-      "number": 24,
-      "formatted": "24",
-      "score": 37.8,
-      "is_flame": false
-    },
-    {
       "number": 14,
       "formatted": "14",
-      "score": 37.5,
+      "score": 62.2,
       "is_flame": false
     },
     {
-      "number": 22,
-      "formatted": "22",
-      "score": 36.6,
-      "is_flame": false
-    },
-    {
-      "number": 2,
-      "formatted": "02",
-      "score": 36.0,
+      "number": 34,
+      "formatted": "34",
+      "score": 45.0,
       "is_flame": false
     },
     {
       "number": 39,
       "formatted": "39",
-      "score": 35.9,
+      "score": 37.4,
+      "is_flame": false
+    },
+    {
+      "number": 27,
+      "formatted": "27",
+      "score": 37.2,
+      "is_flame": false
+    },
+    {
+      "number": 16,
+      "formatted": "16",
+      "score": 27.6,
+      "is_flame": false
+    },
+    {
+      "number": 32,
+      "formatted": "32",
+      "score": 27.6,
+      "is_flame": false
+    },
+    {
+      "number": 19,
+      "formatted": "19",
+      "score": 27.2,
       "is_flame": false
     }
   ],
-  "ai_flame_numbers": [],
+  "ai_flame_numbers": [
+    "14"
+  ],
   "solo_numbers": [
     {
-      "number": 11,
-      "formatted": "11",
-      "freq_in_88": 11,
-      "best_interval": 1,
-      "interval_hits": 2,
-      "draws_since_last": 0,
-      "score": 78.6,
-      "reason": "近88期開11次，間隔1期規律出現2次（已隔0期）"
+      "number": 34,
+      "formatted": "34",
+      "freq_in_88": 14,
+      "best_interval": 4,
+      "interval_hits": 3,
+      "draws_since_last": 3,
+      "score": 85.7,
+      "reason": "近88期開14次，間隔4期規律出現3次（已隔3期）"
     },
     {
-      "number": 22,
-      "formatted": "22",
-      "freq_in_88": 10,
+      "number": 27,
+      "formatted": "27",
+      "freq_in_88": 11,
       "best_interval": 2,
       "interval_hits": 2,
       "draws_since_last": 1,
-      "score": 78.0,
-      "reason": "近88期開10次，間隔2期規律出現2次（已隔1期）"
+      "score": 78.6,
+      "reason": "近88期開11次，間隔2期規律出現2次（已隔1期）"
     }
   ],
   "tudigong_number": {
     "number": 14,
     "formatted": "14",
-    "target_date": "2026-12-30",
+    "target_date": "2026-12-31",
     "freq_in_88": 17,
     "show": true,
-    "is_flame": false,
-    "ai_score": 37.5,
+    "is_flame": true,
+    "ai_score": 62.2,
     "note": "01～39 強勢池自由嚴選（近88期開 17 次）｜★與主牌雙重共振"
   },
   "tail_and_bs": {
     "best_tail": {
       "tail": 4,
-      "count": 51,
-      "omitted": 0,
-      "score": 89.4,
+      "count": 49,
+      "omitted": 1,
+      "score": 91.1,
       "nums": [
         "04",
         "14",
@@ -104,9 +106,9 @@
     "top3_tails": [
       {
         "tail": 4,
-        "count": 51,
-        "omitted": 0,
-        "score": 89.4,
+        "count": 49,
+        "omitted": 1,
+        "score": 91.1,
         "nums": [
           "04",
           "14",
@@ -117,8 +119,8 @@
       {
         "tail": 9,
         "count": 51,
-        "omitted": 3,
-        "score": 78.9,
+        "omitted": 4,
+        "score": 90.4,
         "nums": [
           "09",
           "19",
@@ -127,26 +129,26 @@
         ]
       },
       {
-        "tail": 2,
-        "count": 50,
-        "omitted": 1,
-        "score": 74.0,
+        "tail": 6,
+        "count": 43,
+        "omitted": 0,
+        "score": 81.7,
         "nums": [
-          "02",
-          "12",
-          "22",
-          "32"
+          "06",
+          "16",
+          "26",
+          "36"
         ]
       }
     ],
     "big_small": {
-      "big_count": 48,
-      "small_count": 36,
+      "big_count": 49,
+      "small_count": 35,
       "tie_count": 4,
-      "big_prob": 54.5,
-      "small_prob": 40.9,
+      "big_prob": 55.7,
+      "small_prob": 39.8,
       "tie_prob": 4.5,
-      "avg_sum": 105.3
+      "avg_sum": 105.6
     }
   },
   "cold_tracking": {
@@ -154,31 +156,31 @@
       {
         "number": 13,
         "formatted": "13",
-        "omitted_draws": 24,
+        "omitted_draws": 25,
         "last_seen_date": "2026-12-01"
       },
       {
         "number": 1,
         "formatted": "01",
-        "omitted_draws": 20,
+        "omitted_draws": 21,
         "last_seen_date": "2026-12-05"
       },
       {
         "number": 18,
         "formatted": "18",
-        "omitted_draws": 20,
+        "omitted_draws": 21,
         "last_seen_date": "2026-12-05"
       },
       {
         "number": 31,
         "formatted": "31",
-        "omitted_draws": 15,
+        "omitted_draws": 16,
         "last_seen_date": "2026-12-11"
       },
       {
         "number": 2,
         "formatted": "02",
-        "omitted_draws": 13,
+        "omitted_draws": 14,
         "last_seen_date": "2026-12-14"
       }
     ],
@@ -234,21 +236,21 @@
     ]
   },
   "weekday_picks": {
-    "target_weekday": 2,
-    "target_label": "星期三",
+    "target_weekday": 3,
+    "target_label": "星期四",
     "today_pick": {
-      "weekday": 2,
-      "label": "星期三",
-      "number": 39,
-      "formatted": "39",
-      "hits": 4,
+      "weekday": 3,
+      "label": "星期四",
+      "number": 14,
+      "formatted": "14",
+      "hits": 8,
       "sample_draws": 20,
-      "prob_pct": 20.0,
-      "recent8": 4,
-      "since_wd": 1,
-      "score": 41.8,
+      "prob_pct": 40.0,
+      "recent8": 3,
+      "since_wd": 0,
+      "score": 54.5,
       "is_today": true,
-      "reason": "近20個星期三開出 4 次（20.0%），近8週同日出 4 次，已隔 1 週"
+      "reason": "近20個星期四開出 8 次（40.0%），近8週同日出 3 次，已隔 0 週"
     },
     "weekly": [
       {
@@ -261,7 +263,7 @@
         "prob_pct": 30.0,
         "recent8": 3,
         "since_wd": 0,
-        "score": 43.5,
+        "score": 39.7,
         "is_today": false,
         "reason": "近20個星期一開出 6 次（30.0%），近8週同日出 3 次，已隔 0 週"
       },
@@ -275,23 +277,23 @@
         "prob_pct": 20.0,
         "recent8": 3,
         "since_wd": 0,
-        "score": 33.6,
+        "score": 40.2,
         "is_today": false,
         "reason": "近20個星期二開出 4 次（20.0%），近8週同日出 3 次，已隔 0 週"
       },
       {
         "weekday": 2,
         "label": "星期三",
-        "number": 39,
-        "formatted": "39",
-        "hits": 4,
+        "number": 12,
+        "formatted": "12",
+        "hits": 5,
         "sample_draws": 20,
-        "prob_pct": 20.0,
+        "prob_pct": 25.0,
         "recent8": 4,
-        "since_wd": 1,
-        "score": 41.8,
-        "is_today": true,
-        "reason": "近20個星期三開出 4 次（20.0%），近8週同日出 4 次，已隔 1 週"
+        "since_wd": 0,
+        "score": 38.1,
+        "is_today": false,
+        "reason": "近20個星期三開出 5 次（25.0%），近8週同日出 4 次，已隔 0 週"
       },
       {
         "weekday": 3,
@@ -303,8 +305,8 @@
         "prob_pct": 40.0,
         "recent8": 3,
         "since_wd": 0,
-        "score": 46.7,
-        "is_today": false,
+        "score": 54.5,
+        "is_today": true,
         "reason": "近20個星期四開出 8 次（40.0%），近8週同日出 3 次，已隔 0 週"
       },
       {
@@ -317,7 +319,7 @@
         "prob_pct": 25.0,
         "recent8": 2,
         "since_wd": 5,
-        "score": 39.2,
+        "score": 37.9,
         "is_today": false,
         "reason": "近20個星期五開出 5 次（25.0%），近8週同日出 2 次，已隔 5 週"
       },
@@ -331,7 +333,7 @@
         "prob_pct": 30.0,
         "recent8": 4,
         "since_wd": 2,
-        "score": 48.0,
+        "score": 47.7,
         "is_today": false,
         "reason": "近20個星期六開出 6 次（30.0%），近8週同日出 4 次，已隔 2 週"
       }
@@ -340,100 +342,100 @@
   "cycle_patterns": {
     "lag_3_to_5_rules": [
       {
-        "trigger": "30",
-        "trigger_date": "2026-12-26",
-        "lag": 3,
-        "target": "39",
-        "hits": 7,
-        "total": 20,
-        "probability": 0.35,
-        "lift": 2.73
+        "trigger": "19",
+        "trigger_date": "2026-12-25",
+        "lag": 5,
+        "target": "30",
+        "hits": 6,
+        "total": 12,
+        "probability": 0.5,
+        "lift": 3.9
       },
       {
-        "trigger": "34",
-        "trigger_date": "2026-12-26",
+        "trigger": "38",
+        "trigger_date": "2026-12-28",
         "lag": 3,
-        "target": "14",
+        "target": "05",
         "hits": 6,
         "total": 14,
         "probability": 0.4286,
         "lift": 3.34
       },
       {
-        "trigger": "15",
-        "trigger_date": "2026-12-24",
-        "lag": 5,
-        "target": "28",
-        "hits": 5,
-        "total": 9,
-        "probability": 0.5556,
-        "lift": 4.33
-      },
-      {
-        "trigger": "19",
+        "trigger": "06",
         "trigger_date": "2026-12-25",
-        "lag": 4,
-        "target": "36",
-        "hits": 5,
-        "total": 12,
-        "probability": 0.4167,
-        "lift": 3.25
-      },
-      {
-        "trigger": "34",
-        "trigger_date": "2026-12-25",
-        "lag": 4,
-        "target": "30",
-        "hits": 5,
-        "total": 13,
-        "probability": 0.3846,
-        "lift": 3.0
-      },
-      {
-        "trigger": "14",
-        "trigger_date": "2026-12-24",
         "lag": 5,
-        "target": "39",
+        "target": "16",
         "hits": 5,
-        "total": 15,
-        "probability": 0.3333,
-        "lift": 2.6
+        "total": 10,
+        "probability": 0.5,
+        "lift": 3.9
       },
       {
-        "trigger": "14",
-        "trigger_date": "2026-12-24",
-        "lag": 5,
-        "target": "02",
-        "hits": 5,
-        "total": 15,
-        "probability": 0.3333,
-        "lift": 2.6
-      },
-      {
-        "trigger": "30",
-        "trigger_date": "2026-12-26",
-        "lag": 3,
-        "target": "30",
-        "hits": 5,
-        "total": 20,
-        "probability": 0.25,
-        "lift": 1.95
-      },
-      {
-        "trigger": "30",
-        "trigger_date": "2026-12-26",
+        "trigger": "38",
+        "trigger_date": "2026-12-28",
         "lag": 3,
         "target": "14",
         "hits": 5,
+        "total": 14,
+        "probability": 0.3571,
+        "lift": 2.79
+      },
+      {
+        "trigger": "30",
+        "trigger_date": "2026-12-26",
+        "lag": 4,
+        "target": "33",
+        "hits": 5,
         "total": 20,
         "probability": 0.25,
         "lift": 1.95
       },
       {
-        "trigger": "07",
+        "trigger": "30",
         "trigger_date": "2026-12-26",
+        "lag": 4,
+        "target": "32",
+        "hits": 5,
+        "total": 20,
+        "probability": 0.25,
+        "lift": 1.95
+      },
+      {
+        "trigger": "30",
+        "trigger_date": "2026-12-26",
+        "lag": 4,
+        "target": "17",
+        "hits": 5,
+        "total": 20,
+        "probability": 0.25,
+        "lift": 1.95
+      },
+      {
+        "trigger": "10",
+        "trigger_date": "2026-12-28",
         "lag": 3,
-        "target": "06",
+        "target": "30",
+        "hits": 4,
+        "total": 7,
+        "probability": 0.5714,
+        "lift": 4.46
+      },
+      {
+        "trigger": "22",
+        "trigger_date": "2026-12-28",
+        "lag": 3,
+        "target": "19",
+        "hits": 4,
+        "total": 9,
+        "probability": 0.4444,
+        "lift": 3.47
+      },
+      {
+        "trigger": "24",
+        "trigger_date": "2026-12-28",
+        "lag": 3,
+        "target": "14",
         "hits": 4,
         "total": 9,
         "probability": 0.4444,
@@ -442,18 +444,18 @@
       {
         "trigger": "27",
         "trigger_date": "2026-12-26",
-        "lag": 3,
-        "target": "28",
+        "lag": 4,
+        "target": "19",
         "hits": 4,
         "total": 9,
         "probability": 0.4444,
         "lift": 3.47
       },
       {
-        "trigger": "36",
-        "trigger_date": "2026-12-25",
+        "trigger": "27",
+        "trigger_date": "2026-12-26",
         "lag": 4,
-        "target": "24",
+        "target": "30",
         "hits": 4,
         "total": 9,
         "probability": 0.4444,
@@ -462,118 +464,157 @@
     ],
     "repeating_lead_pairs": [
       {
-        "lead": "30",
+        "lead": "38",
+        "active_now": true,
+        "pair": [
+          "05",
+          "30"
+        ],
+        "hits": 11,
+        "lead_occurrences": 15,
+        "hit_rate": 0.733
+      },
+      {
+        "lead": "14",
+        "active_now": true,
+        "pair": [
+          "30",
+          "32"
+        ],
+        "hits": 11,
+        "lead_occurrences": 17,
+        "hit_rate": 0.647
+      },
+      {
+        "lead": "14",
+        "active_now": true,
+        "pair": [
+          "30",
+          "34"
+        ],
+        "hits": 11,
+        "lead_occurrences": 17,
+        "hit_rate": 0.647
+      },
+      {
+        "lead": "14",
+        "active_now": true,
+        "pair": [
+          "30",
+          "39"
+        ],
+        "hits": 11,
+        "lead_occurrences": 17,
+        "hit_rate": 0.647
+      },
+      {
+        "lead": "38",
+        "active_now": true,
+        "pair": [
+          "26",
+          "30"
+        ],
+        "hits": 10,
+        "lead_occurrences": 15,
+        "hit_rate": 0.667
+      },
+      {
+        "lead": "14",
+        "active_now": true,
+        "pair": [
+          "16",
+          "30"
+        ],
+        "hits": 10,
+        "lead_occurrences": 17,
+        "hit_rate": 0.588
+      },
+      {
+        "lead": "14",
         "active_now": true,
         "pair": [
           "32",
           "39"
         ],
-        "hits": 14,
-        "lead_occurrences": 21,
-        "hit_rate": 0.667
+        "hits": 10,
+        "lead_occurrences": 17,
+        "hit_rate": 0.588
       },
       {
-        "lead": "30",
+        "lead": "21",
         "active_now": true,
         "pair": [
-          "21",
+          "32",
           "39"
         ],
-        "hits": 13,
-        "lead_occurrences": 21,
-        "hit_rate": 0.619
+        "hits": 9,
+        "lead_occurrences": 10,
+        "hit_rate": 0.9
       },
       {
-        "lead": "30",
+        "lead": "38",
         "active_now": true,
         "pair": [
-          "30",
-          "39"
+          "05",
+          "26"
         ],
-        "hits": 13,
-        "lead_occurrences": 21,
-        "hit_rate": 0.619
+        "hits": 9,
+        "lead_occurrences": 15,
+        "hit_rate": 0.6
       },
       {
-        "lead": "30",
+        "lead": "38",
         "active_now": true,
         "pair": [
-          "14",
-          "30"
+          "11",
+          "26"
         ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "14",
-          "39"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "17",
-          "21"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "17",
-          "39"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "20",
-          "39"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "21",
-          "32"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
-      },
-      {
-        "lead": "30",
-        "active_now": true,
-        "pair": [
-          "30",
-          "32"
-        ],
-        "hits": 12,
-        "lead_occurrences": 21,
-        "hit_rate": 0.571
+        "hits": 9,
+        "lead_occurrences": 15,
+        "hit_rate": 0.6
       }
     ]
   },
   "recent_graded_history": [
+    {
+      "draw_date": "2026-12-30",
+      "actual_numbers": [
+        "12",
+        "17",
+        "21",
+        "23",
+        "26"
+      ],
+      "predicted_recommended": [
+        "11",
+        "21",
+        "24",
+        "14",
+        "22",
+        "02",
+        "39"
+      ],
+      "predicted_solo": [
+        "11",
+        "22"
+      ],
+      "predicted_tudigong": "14",
+      "predicted_flames": [],
+      "tudigong_is_flame": false,
+      "hit_numbers": [
+        "21"
+      ],
+      "hit_count": 1,
+      "hit_categories": [
+        "推薦7碼(21)"
+      ],
+      "tudigong_hit": false,
+      "predicted_weekday": "39",
+      "weekday_hit": false,
+      "predicted_tail": 4,
+      "tail_hit": false,
+      "tail_hit_nums": []
+    },
     {
       "draw_date": "2026-12-29",
       "actual_numbers": [
@@ -1741,46 +1782,6 @@
       "tail_hit_nums": [
         "12"
       ]
-    },
-    {
-      "draw_date": "2026-11-25",
-      "actual_numbers": [
-        "06",
-        "12",
-        "29",
-        "32",
-        "34"
-      ],
-      "predicted_recommended": [
-        "30",
-        "34",
-        "13",
-        "23",
-        "07",
-        "06",
-        "35"
-      ],
-      "predicted_solo": [
-        "30",
-        "23"
-      ],
-      "predicted_tudigong": "13",
-      "predicted_flames": [],
-      "tudigong_is_flame": false,
-      "hit_numbers": [
-        "06",
-        "34"
-      ],
-      "hit_count": 2,
-      "hit_categories": [
-        "推薦7碼(34,06)"
-      ],
-      "tudigong_hit": false,
-      "predicted_weekday": "13",
-      "weekday_hit": false,
-      "predicted_tail": 0,
-      "tail_hit": false,
-      "tail_hit_nums": []
     }
   ]
 }
