@@ -1,5 +1,47 @@
 [
   {
+    "draw_date": "2027-01-02",
+    "actual_numbers": [
+      "03",
+      "10",
+      "17",
+      "20",
+      "38"
+    ],
+    "predicted_recommended": [
+      "30",
+      "38",
+      "17",
+      "02",
+      "21",
+      "26",
+      "23"
+    ],
+    "predicted_solo": [
+      "38",
+      "17"
+    ],
+    "predicted_tudigong": "38",
+    "predicted_flames": [],
+    "tudigong_is_flame": false,
+    "hit_numbers": [
+      "17",
+      "38"
+    ],
+    "hit_count": 2,
+    "hit_categories": [
+      "五路財神牌",
+      "獨支(38,17)",
+      "推薦7碼(38,17)"
+    ],
+    "tudigong_hit": true,
+    "predicted_weekday": "32",
+    "weekday_hit": false,
+    "predicted_tail": 6,
+    "tail_hit": false,
+    "tail_hit_nums": []
+  },
+  {
     "draw_date": "2027-01-01",
     "actual_numbers": [
       "03",
